@@ -1,9 +1,9 @@
 class SingBoxBeta < Formula
   desc "Universal proxy platform"
   homepage "https://sing-box.sagernet.org"
-  version "1.15.0-alpha.17" # VERSION_PLACEHOLDER
+  version "1.15.0-alpha.18" # VERSION_PLACEHOLDER
   url "https://github.com/SagerNet/sing-box/archive/refs/tags/v#{version}.tar.gz"
-  sha256 "357f582a4d8750233ea5e3234957ac72da6454780ce02902385f74db2653c863" # source_sha
+  sha256 "81eb24adf73a53efdba78ff252b94a53cab00a74462c8f699497a1a8ffe8fb3c" # source_sha
   license "GPL-3.0-or-later"
   head "https://github.com/SagerNet/sing-box.git", branch: "main"
 
